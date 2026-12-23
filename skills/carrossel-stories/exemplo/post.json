@@ -1,0 +1,10 @@
+{
+  "formato": "carrossel",
+  "marca": {"cor": "#17324D", "texto": "#FFFFFF", "fonte": "Figtree"},
+  "laminas": [
+    {"titulo": "Vai viajar? Olha isso antes de fechar a casa", "texto": "5 coisas que levam 10 minutos"},
+    {"etiqueta": "Na cozinha", "titulo": "Fecha o registro do gás", "texto": "E tira o lixo. Você vai agradecer na volta."},
+    {"etiqueta": "Na sala", "titulo": "Tira da tomada", "texto": "TV, computador e carregador.\nA geladeira fica ligada."},
+    {"titulo": "Salva pra próxima viagem", "lista": ["Gás fechado", "Lixo na rua", "Aparelhos fora da tomada", "Janelas trancadas", "Alguém com a chave reserva"]}
+  ]
+}

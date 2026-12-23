@@ -1,0 +1,11 @@
+__pycache__/
+.env
+*.mp4
+*.mov
+*.MOV
+*.wav
+*.palavras.json
+*.transcricao.txt
+*-conferencia.png
+clientes/
+.DS_Store
